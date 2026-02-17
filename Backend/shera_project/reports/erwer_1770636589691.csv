@@ -1,0 +1,9 @@
+SHERA Energy Efficiency Report
+Report Name:,erwer
+Report Type:,STANDARD
+Generated:,2026-02-09 16:59:49
+
+ID,User Email,Workload Type,CPU Usage (%),Memory (GB),Disk I/O,Network,VMs Required,Energy Rating,Efficiency Label,Power Before (W),Power After (W),Savings (W),Savings (%),Date
+15,hello@gmail.com,WEB_SERVER,19.50,26.60,262.00,299.00,2,5,Excellent,136.70,86.85,49.85,36.47%,2026-02-09 16:59:01
+14,hello@gmail.com,WEB_SERVER,26.00,32.80,380.00,178.00,2,5,Excellent,136.70,104.66,32.04,23.44%,2026-02-09 16:00:23
+12,hello@gmail.com,DATABASE,18.00,23.80,200.00,180.00,2,5,Excellent,134.04,84.33,49.71,37.09%,2026-02-09 15:13:22

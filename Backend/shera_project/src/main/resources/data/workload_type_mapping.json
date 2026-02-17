@@ -1,0 +1,12 @@
+{
+  "API": 0,
+  "BATCH": 1,
+  "CACHE": 2,
+  "COMPUTE": 3,
+  "DATABASE": 4,
+  "IOT_GATEWAY": 5,
+  "MACHINE_LEARNING": 6,
+  "STORAGE": 7,
+  "VIDEO_STREAMING": 8,
+  "WEB_SERVER": 9
+}
